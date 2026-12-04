@@ -64,3 +64,10 @@ backups/
 .vs/
 .vercel
 .env*
+
+# Analysis artifacts
+_analysis/
+_tree.txt
+*.pack
+*.sst
+.vercel/
