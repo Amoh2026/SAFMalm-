@@ -1,4 +1,4 @@
-// src/app/member/boka/page.tsx
+﻿// src/app/member/boka/page.tsx
 
 "use client";
 
@@ -48,7 +48,7 @@ export default function MemberBokaPage() {
     if (user) {
       setFormData(prev => ({
         ...prev,
-        name: user.displayName || user.name || '',
+        name: user.name || '',
         email: user.email || '',
       }));
     }
@@ -140,12 +140,12 @@ export default function MemberBokaPage() {
 
     return times;
   };
-
-  const getSlotStatus = (date: string, time: string): 'free' | 'pending' | 'approved' => {
-    const booking = existingBookings.find(b => b.date === date && b.time === time);
-    if (!booking) return 'free';
-    return booking.status;
-  };
+const getSlotStatus = (date: string, time: string): 'free' | 'pending' | 'approved' => {
+  const booking = existingBookings.find(b => b.date === date && b.time === time);
+  if (!booking) return 'free';
+  if (booking.status === 'rejected') return 'free';
+  return booking.status;
+};
 
   const isSlotTaken = (date: string, time: string): boolean => {
     return getSlotStatus(date, time) !== 'free';
@@ -260,7 +260,7 @@ export default function MemberBokaPage() {
       if (docRef.id) {
         setSuccess(true);
         setFormData({
-          name: user.displayName || user.name || '',
+          name: user.name || '',
           phone: '',
           email: user.email || '',
           responsiblePerson: '',

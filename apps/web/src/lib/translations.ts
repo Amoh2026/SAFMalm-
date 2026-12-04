@@ -1,4 +1,4 @@
-// translations.ts - Complete translation system
+﻿// translations.ts - Complete translation system
 // Languages: Swedish (sv), English (en), French (fr), Arabic (ar)
 
 export type TranslationKey = string;
@@ -530,7 +530,6 @@ export const translations: Translations = {
       skolstartEmail: "malmostad@malmo.se",
       skolstartAddress: "Pilgatan 7, Malmö",
       skaneGyTitle: "Skånegy - Gymnasiet",
-      skaneGyDesc: "Portal för gymnasieansökan i Skåne och västra Blekinge",
       skaneGyTags: "gymnasium #highschool #skane",
       skaneGyPhone: "040-34 10 00",
       visitWebsite: "Besök",
@@ -1222,7 +1221,6 @@ export const translations: Translations = {
       skolstartEmail: "malmostad@malmo.se",
       skolstartAddress: "Pilgatan 7, Malmö",
       skaneGyTitle: "Skånegy - High School",
-      skaneGyDesc: "Portal for high school application in Skåne and western Blekinge",
       skaneGyTags: "gymnasium #highschool #skane",
       skaneGyPhone: "040-34 10 00",
       visitWebsite: "Visit",
@@ -1623,7 +1621,7 @@ export const translations: Translations = {
       communityStrengthText: "Une association culturelle rassemble les gens autour d'une culture, d'une histoire, d'une langue et d'une communauté partagées. Les membres participent volontairement – pas seulement pour un gain personnel, mais pour renforcer toute la communauté.",
       individualInterest: "L'Intérêt de l'Individu",
       individualInterestText: "Une personne bénéficie lorsque sa communauté est forte. En participant à des événements culturels, en aidant les familles, en soutenant les jeunes et en partageant les traditions, les membres créent un réseau où tout le monde peut bénéficier.",
-      philosophyDescription: "SAF est plus qu'un lieu de célébrations culturelles. C'est une forme de participation civique où la culture devient un moyen de construire communauté, solidarité, appartenance et coopération.", becomeMember: "Bli Medlem",
+      philosophyDescription: "SAF est plus qu'un lieu de célébrations culturelles. C'est une forme de participation civique où la culture devient un moyen de construire communauté, solidarité, appartenance et coopération.",
       becomeMember: "Devenir Membre",
       readMore: "Lire Plus",
       seeAllPosts: "Voir tous les articles",
@@ -1916,7 +1914,6 @@ export const translations: Translations = {
       skolstartEmail: "malmostad@malmo.se",
       skolstartAddress: "Pilgatan 7, Malmö",
       skaneGyTitle: "Skånegy - Lycée",
-      skaneGyDesc: "Portail pour les candidatures au lycée en Scanie et Blekinge occidental",
       skaneGyTags: "lycée #secondaire #skane",
       skaneGyPhone: "040-34 10 00",
       visitWebsite: "Visiter",
@@ -2316,7 +2313,7 @@ export const translations: Translations = {
       communityStrengthText: "تجمع الجمعية الثقافية الناس حول ثقافة وتاريخ ولغة ومجتمع مشترك. يشارك الأعضاء طوعًا – ليس فقط لمصلحة شخصية، بل لتقوية المجتمع بأكمله.",
       individualInterest: "مصلحة الفرد",
       individualInterestText: "يستفيد الشخص عندما يكون مجتمعه قويًا. من خلال المشاركة في الفعاليات الثقافية، ومساعدة الأسر، ودعم الشباب، ومشاركة التقاليد، ينشئ الأعضاء شبكة يمكن للجميع الاستفادة منها.",
-      philosophyDescription: "SAF هو أكثر من مجرد مكان للاحتفالات الثقافية. إنه شكل من أشكال المشاركة المدنية حيث تصبح الثقافة وسيلة لبناء المجتمع والتضامن والانتماء والتعاون.", becomeMember: "Bli Medlem",
+      philosophyDescription: "SAF هو أكثر من مجرد مكان للاحتفالات الثقافية. إنه شكل من أشكال المشاركة المدنية حيث تصبح الثقافة وسيلة لبناء المجتمع والتضامن والانتماء والتعاون.",
       becomeMember: "انضم كعضو",
       readMore: "اقرأ المزيد",
       seeAllPosts: "عرض جميع المقالات",
@@ -2608,7 +2605,6 @@ export const translations: Translations = {
       skolstartEmail: "malmostad@malmo.se",
       skolstartAddress: "Pilgatan 7، مالمو",
       skaneGyTitle: "Skånegy - المدرسة الثانوية",
-      skaneGyDesc: "بوابة التقديم للمدرسة الثانوية في سكونه وغرب بليكينج",
       skaneGyTags: "ثانوية #تعليم_ثانوي #سكونه",
       skaneGyPhone: "040-34 10 00",
       visitWebsite: "زيارة",

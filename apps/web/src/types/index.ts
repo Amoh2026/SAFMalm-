@@ -65,3 +65,8 @@ export interface MemberBookingCreate {
   userId?: string | null;
   userEmail?: string;
 }
+// Re-export from dedicated files
+export * from './post.types';
+export * from './event.types';
+export * from './member.types';
+export * from './chat';

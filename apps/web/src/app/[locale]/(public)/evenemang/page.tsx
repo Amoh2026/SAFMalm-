@@ -9,7 +9,7 @@ import { ArrowRight, Images, Calendar, MapPin, Clock, Users, History, ChevronDow
 import { db } from '@/lib/firebase/client';
 import { collection, getDocs, query, orderBy } from 'firebase/firestore';
 
-import type { Visibility } from '@/components/ui/FileUploadWithVisibility';
+type Visibility = 'PUBLIC' | 'MEMBER' | 'ADMIN';
 
 // Mock-data for media
 const eventMedia = {

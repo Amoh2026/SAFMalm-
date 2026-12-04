@@ -2,9 +2,10 @@
 
 import type { ReactNode } from 'react';
 
-interface Column {
+export interface Column<T = any> {
   key: string;
   label: string;
+  render?: (item: T) => React.ReactNode;
 }
 
 interface DataTableProps<T extends Record<string, any> = Record<string, any>> {

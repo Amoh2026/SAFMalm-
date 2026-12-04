@@ -1,4 +1,4 @@
-// src/app/member/contact/page.tsx
+﻿// src/app/member/contact/page.tsx
 
 "use client";
 
@@ -37,7 +37,7 @@ export default function MemberContactPage() {
     if (user) {
       setFormData(prev => ({
         ...prev,
-        name: user.displayName || user.name || '',
+        name: user.name || '',
         email: user.email || '',
       }));
     }

@@ -10,7 +10,7 @@ import { AlertCircle, CheckCircle, Loader2, Eye, EyeOff } from 'lucide-react';
 import { useTranslations } from '@/hooks/useTranslation';
 
 function ResetPasswordForm() {
-  const { t } = useTranslations();
+    const t = useTranslations();
   const router = useRouter();
   const searchParams = useSearchParams();
   const token = searchParams.get('token');

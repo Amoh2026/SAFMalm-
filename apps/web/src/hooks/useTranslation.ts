@@ -11,7 +11,7 @@ export function useTranslations() {
 export function getTranslations(locale: string) {
   return (key: string): string => {
     const keys = key.split('.');
-    let value = translations[locale as keyof typeof translations];
+   let value: any = translations[locale as keyof typeof translations];
     
     if (!value) {
       value = translations.sv;
