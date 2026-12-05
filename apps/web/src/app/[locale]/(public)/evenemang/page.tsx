@@ -152,7 +152,7 @@ export default function EventsPage() {
       <section className="relative w-full overflow-hidden bg-gray-100">
         <div className="relative w-full h-75 md:h-100 lg:h-125">
           <Image
-            src="/images/evenemang.png"
+            src="/images/evenemang.jpg"
             alt={tr('eventsTitle')}
             fill
             className="object-contain object-center"
